@@ -751,6 +751,48 @@
         const weekTest = school.weekTest;
         const tracker = state.weekTracker[schoolId];
         const completeTasks = weekTest.tasks.filter((task) => tracker.tasks[task.id]).length;
+        const study = weekTest.studyGuide;
+        const studySectionsMarkup = (study?.sections || [])
+          .map(
+            (section, index) => `
+              <details class="study-section" ${index === 0 ? "open" : ""}>
+                <summary>
+                  <strong>${escapeHtml(section.title)}</strong>
+                  ${icon("chevron-down")}
+                </summary>
+                <div class="study-section-body">${section.bodyHtml}</div>
+              </details>
+            `,
+          )
+          .join("");
+        const studyChecksMarkup = (study?.checks || [])
+          .map(
+            (check, index) => `
+              <details class="study-check">
+                <summary>
+                  <span>${index + 1}</span>
+                  ${escapeHtml(check.question)}
+                </summary>
+                <p>${check.answerHtml}</p>
+              </details>
+            `,
+          )
+          .join("");
+        const studyMarkup = study
+          ? `
+            <section class="week-study" aria-labelledby="week-study-${schoolId}">
+              <div class="week-study-heading">
+                <h4 id="week-study-${schoolId}">${icon("book-open-check")} 本章在线学习</h4>
+                <p>${escapeHtml(study.intro)}</p>
+              </div>
+              <div class="study-sections">${studySectionsMarkup}</div>
+              <div class="study-checks">
+                <h5>闭卷自测</h5>
+                ${studyChecksMarkup}
+              </div>
+            </section>
+          `
+          : "";
 
         const tasksMarkup = weekTest.tasks
           .map(
@@ -821,6 +863,7 @@
               <p class="week-school-focus">${escapeHtml(weekTest.objective)}</p>
             </header>
             <div class="week-school-body">
+              ${studyMarkup}
               <div class="week-task-list">${tasksMarkup}</div>
               <div class="week-task-progress" data-week-task-progress>
                 <span>本周任务完成度</span>

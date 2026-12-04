@@ -1523,6 +1523,221 @@ summary:focus-visible {
   line-height: 1.75;
 }
 
+.week-study {
+  overflow: hidden;
+  background: var(--school-test-soft);
+  border: 1px solid color-mix(in srgb, var(--school-test-accent) 26%, var(--line));
+}
+
+.week-study-heading {
+  padding: 14px 15px;
+  border-bottom: 1px solid color-mix(in srgb, var(--school-test-accent) 24%, var(--line));
+}
+
+.week-study-heading h4 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: var(--school-test-accent);
+  font-family: var(--serif);
+  font-size: 17px;
+}
+
+.week-study-heading h4 svg {
+  width: 17px;
+  height: 17px;
+}
+
+.week-study-heading p {
+  margin: 5px 0 0;
+  color: var(--ink-soft);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.study-section {
+  background: rgba(255, 253, 248, 0.72);
+  border-bottom: 1px solid var(--line);
+}
+
+.study-section:last-child {
+  border-bottom: 0;
+}
+
+.study-section > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.study-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.study-section > summary strong {
+  font-size: 12px;
+}
+
+.study-section > summary svg {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  color: var(--school-test-accent);
+  transition: transform 160ms ease;
+}
+
+.study-section[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+.study-section-body {
+  padding: 2px 15px 16px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.study-section-body p {
+  margin: 8px 0;
+}
+
+.study-list {
+  margin: 8px 0;
+  padding-left: 19px;
+}
+
+.study-list li {
+  margin: 5px 0;
+}
+
+.study-callout {
+  padding: 9px 11px;
+  color: var(--ink-soft);
+  background: #fffef9;
+  border-left: 3px solid var(--school-test-accent);
+}
+
+.study-table-wrap {
+  overflow-x: auto;
+  margin: 10px 0;
+}
+
+.study-table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 10px;
+}
+
+.study-table th,
+.study-table td {
+  padding: 7px 8px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+  text-align: left;
+}
+
+.study-table th {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--school-test-accent) 11%, #f1f3ef);
+}
+
+.study-section-body .code-block {
+  margin: 12px -4px;
+  font-size: 10px;
+}
+
+.study-section-body code:not(pre code) {
+  padding: 1px 4px;
+  color: var(--school-test-accent);
+  background: #fff;
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 0.95em;
+}
+
+.loop-anatomy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.loop-anatomy span {
+  padding: 4px 7px;
+  color: var(--school-test-accent);
+  background: #fff;
+  border: 1px solid color-mix(in srgb, var(--school-test-accent) 32%, var(--line));
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.loop-anatomy i {
+  color: var(--muted);
+  font-style: normal;
+}
+
+.study-checks {
+  padding: 13px 14px 15px;
+  background: rgba(255, 255, 255, 0.48);
+  border-top: 1px solid color-mix(in srgb, var(--school-test-accent) 24%, var(--line));
+}
+
+.study-checks h5 {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 14px;
+}
+
+.study-check {
+  border-top: 1px dashed var(--line);
+}
+
+.study-check > summary {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 7px;
+  padding: 9px 0;
+  cursor: pointer;
+  font-size: 10px;
+  line-height: 1.55;
+  list-style: none;
+}
+
+.study-check > summary::-webkit-details-marker {
+  display: none;
+}
+
+.study-check > summary span {
+  display: grid;
+  width: 19px;
+  height: 19px;
+  place-items: center;
+  color: var(--school-test-accent);
+  border: 1px solid color-mix(in srgb, var(--school-test-accent) 35%, var(--line));
+  border-radius: 50%;
+  font-family: var(--number);
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.study-check p {
+  margin: 0 0 10px 27px;
+  padding: 8px 9px;
+  color: var(--muted);
+  background: #fff;
+  border-left: 2px solid var(--school-test-accent);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
 .week-task-list {
   display: grid;
   gap: 0;
