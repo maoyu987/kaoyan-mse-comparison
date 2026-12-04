@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="南京大学 831 与同济大学 879 的完整题型模拟卷、分层解析和择校决策对比。"
+    />
+    <title>专业课择校试验台 | 南京大学 831 × 同济大学 879</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-school="nanjing">
+    <a class="skip-link" href="#question-stage">跳到当前题目</a>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">
+          <i data-lucide="book-open-check"></i>
+        </span>
+        <span class="brand-copy">
+          <strong>专业课择校试验台</strong>
+          <span>one paper, one decision</span>
+        </span>
+      </a>
+
+      <nav class="school-tabs" aria-label="学校与结论切换">
+        <button
+          type="button"
+          class="school-tab is-active"
+          data-school-target="nanjing"
+          aria-pressed="true"
+        >
+          <span class="tab-code">831</span>
+          <span>南京大学</span>
+        </button>
+        <button
+          type="button"
+          class="school-tab"
+          data-school-target="tongji"
+          aria-pressed="false"
+        >
+          <span class="tab-code">879</span>
+          <span>同济大学</span>
+        </button>
+        <a class="school-tab week-tab" href="#week-lab">
+          <i data-lucide="flask-conical"></i>
+          <span>一周验证</span>
+        </a>
+        <a class="school-tab conclusion-tab" href="#decision-board">
+          <i data-lucide="scale"></i>
+          <span>择校结论</span>
+        </a>
+      </nav>
+
+      <div class="topbar-tools">
+        <div class="timer-shell" aria-label="当前试卷计时器">
+          <span class="timer-icon" aria-hidden="true">
+            <i data-lucide="timer"></i>
+          </span>
+          <span id="timer-display" class="timer-display" aria-live="polite">03:00:00</span>
+          <button
+            id="timer-toggle"
+            class="icon-button"
+            type="button"
+            aria-label="开始计时"
+            data-tooltip="开始计时"
+          >
+            <i data-lucide="play"></i>
+          </button>
+          <button
+            id="timer-reset"
+            class="icon-button"
+            type="button"
+            aria-label="重置计时"
+            data-tooltip="重置计时"
+          >
+            <i data-lucide="rotate-ccw"></i>
+          </button>
+        </div>
+        <div class="score-chip" aria-live="polite">
+          <span>当前得分</span>
+          <strong id="score-total">0</strong>
+          <span>/ 150</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="school-hero" class="school-hero" aria-labelledby="school-title"></section>
+
+      <section class="evidence-legend" aria-label="资料可信度图例">
+        <span class="evidence-pill official"><i data-lucide="badge-check"></i> 官方依据</span>
+        <span class="evidence-pill publisher"><i data-lucide="library-big"></i> 出版方目录</span>
+        <span class="evidence-pill mock"><i data-lucide="pencil-ruler"></i> 题型模拟</span>
+        <span class="evidence-pill third-party"><i data-lucide="chart-no-axes-combined"></i> 第三方统计</span>
+        <p>模拟卷用于判断题型和复习成本，不冒充任何一年的官方原卷。</p>
+      </section>
+
+      <section class="workspace" aria-label="试卷工作区">
+        <aside class="exam-rail" aria-label="试卷题目导航">
+          <div class="rail-heading">
+            <span class="eyebrow">PAPER MAP</span>
+            <h2 id="paper-title">831 管理与运筹学</h2>
+            <p id="paper-meta">150 分 · 180 分钟</p>
+          </div>
+          <div id="section-nav" class="section-nav"></div>
+          <div class="rail-progress">
+            <div class="progress-copy">
+              <span>评分进度</span>
+              <strong id="scored-count">0 / 0</strong>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <i id="score-progress"></i>
+            </div>
+          </div>
+          <a class="rail-link" href="#knowledge-tree">
+            <i data-lucide="git-branch"></i>
+            查看本卷知识树
+          </a>
+        </aside>
+
+        <section id="question-stage" class="question-stage" aria-label="当前题目">
+          <div class="question-strip-shell">
+            <div class="question-strip-heading">
+              <span class="eyebrow">QUESTION SELECT</span>
+              <span id="question-position">第 1 题 / 共 9 题</span>
+            </div>
+            <div id="question-strip" class="question-strip" role="navigation" aria-label="题目编号"></div>
+          </div>
+
+          <article class="question-sheet">
+            <header class="question-header">
+              <div class="question-number-block">
+                <span>QUESTION</span>
+                <strong id="question-number">01</strong>
+              </div>
+              <div class="question-title-block">
+                <div class="question-meta">
+                  <span id="question-section">管理学</span>
+                  <span id="question-type">主观题</span>
+                  <span id="question-score">20 分</span>
+                </div>
+                <h2 id="question-title">名词解释</h2>
+              </div>
+              <div class="question-arrows">
+                <button
+                  id="prev-question"
+                  class="icon-button bordered"
+                  type="button"
+                  aria-label="上一题"
+                  data-tooltip="上一题"
+                >
+                  <i data-lucide="arrow-left"></i>
+                </button>
+                <button
+                  id="next-question"
+                  class="icon-button bordered"
+                  type="button"
+                  aria-label="下一题"
+                  data-tooltip="下一题"
+                >
+                  <i data-lucide="arrow-right"></i>
+                </button>
+              </div>
+            </header>
+
+            <div id="question-body" class="question-body"></div>
+
+            <div class="answer-workspace">
+              <label for="answer-draft" class="field-label">
+                <i data-lucide="pen-line"></i>
+                我的答题草稿
+              </label>
+              <textarea
+                id="answer-draft"
+                class="answer-draft"
+                rows="7"
+                placeholder="在这里写答题提纲或完整答案。草稿只保留在当前页面，不会写入本地存储。"
+              ></textarea>
+              <div class="answer-toolbar">
+                <div class="score-entry">
+                  <label for="question-score-input">本题得分</label>
+                  <input
+                    id="question-score-input"
+                    type="number"
+                    min="0"
+                    step="0.5"
+                    inputmode="decimal"
+                    value=""
+                    placeholder="0"
+                  />
+                  <span id="question-score-max">/ 20</span>
+                </div>
+                <div class="analysis-actions">
+                  <button id="toggle-analysis" class="button secondary" type="button">
+                    <i data-lucide="scan-text"></i>
+                    <span>查看解析</span>
+                  </button>
+                  <button id="toggle-all-analysis" class="button ghost" type="button">
+                    <i data-lucide="layers-3"></i>
+                    展开整卷解析
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <section id="analysis-panel" class="analysis-panel" hidden aria-live="polite">
+              <div class="analysis-heading">
+                <div>
+                  <span class="eyebrow">WORKED SOLUTION</span>
+                  <h2>分层解析</h2>
+                </div>
+                <span class="analysis-stamp">解析章</span>
+              </div>
+              <div id="analysis-content"></div>
+            </section>
+          </article>
+        </section>
+
+        <aside class="knowledge-rail" aria-label="当前题目的知识路径">
+          <div class="rail-heading">
+            <span class="eyebrow">KNOWLEDGE TRACE</span>
+            <h2>本题知识坐标</h2>
+            <p>从一级模块定位到三级考点，再回到可计分答案。</p>
+          </div>
+          <div id="current-knowledge" class="current-knowledge"></div>
+          <div class="score-structure">
+            <div class="score-structure-heading">
+              <span>本卷结构</span>
+              <strong id="paper-total-score">150</strong>
+            </div>
+            <div id="section-score-list" class="section-score-list"></div>
+          </div>
+          <div class="rail-source">
+            <span class="eyebrow">SOURCE NOTE</span>
+            <p id="current-source-note"></p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="week-lab" class="week-lab" aria-labelledby="week-lab-title">
+        <div class="week-lab-inner">
+          <div class="week-lab-heading">
+            <div>
+              <span class="eyebrow">ONE-WEEK FIT TEST</span>
+              <h2 id="week-lab-title">用一周验证，哪门专业课更适合你的学习方式</h2>
+              <p>
+                不要求完成整卷能力。两校各选一个最可能决定成败的章节，用相同节奏完成阅读、输出、闭卷回忆和迁移测试。
+              </p>
+            </div>
+            <button id="week-reset" class="button ghost week-reset" type="button">
+              <i data-lucide="rotate-ccw"></i>
+              清空本周记录
+            </button>
+          </div>
+          <div class="week-rhythm" aria-label="一周验证节奏">
+            <span><b>Day 1</b> 理解与框架</span>
+            <span><b>Day 2</b> 首次输出</span>
+            <span><b>Day 4</b> 闭卷回忆</span>
+            <span><b>Day 7</b> 新题迁移</span>
+          </div>
+          <div id="week-school-grid" class="week-school-grid"></div>
+          <div id="week-verdict" class="week-verdict" aria-live="polite"></div>
+          <p class="week-privacy">
+            完成勾选、自评分和笔记只保存在当前浏览器的 localStorage，不会上传；答题草稿仍只在当前页面保留。
+          </p>
+        </div>
+      </section>
+
+      <section id="knowledge-tree" class="knowledge-tree-section" aria-labelledby="knowledge-tree-title">
+        <div class="section-heading">
+          <span class="eyebrow">THREE-LEVEL INDEX</span>
+          <h2 id="knowledge-tree-title">教材知识点对应与解析</h2>
+          <p>按教材与官方大纲组织核心考点。展开每个考点可查看定义、考试角度、关键结论和常见失分点。</p>
+        </div>
+        <div class="knowledge-toolbar">
+          <div id="knowledge-summary" class="knowledge-summary" aria-live="polite"></div>
+          <label class="knowledge-search" for="knowledge-search-input">
+            <i data-lucide="search"></i>
+            <input
+              id="knowledge-search-input"
+              type="search"
+              placeholder="搜索概念、公式或章节"
+              autocomplete="off"
+            />
+            <button id="knowledge-search-clear" type="button" class="icon-button" aria-label="清除搜索">
+              <i data-lucide="x"></i>
+            </button>
+          </label>
+        </div>
+        <p id="knowledge-search-status" class="knowledge-search-status" aria-live="polite"></p>
+        <div id="full-knowledge-tree" class="full-knowledge-tree"></div>
+      </section>
+
+      <section class="sources-section" aria-labelledby="sources-title">
+        <div class="section-heading compact-heading">
+          <span class="eyebrow">EVIDENCE DESK</span>
+          <h2 id="sources-title">本页资料来源</h2>
+        </div>
+        <div id="source-list" class="source-list"></div>
+      </section>
+
+      <section id="decision-board" class="decision-board" aria-labelledby="decision-title"></section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        页面内容用于个人择校判断。官方信息以学校 2028 年最终招生目录、考试大纲和复试细则为准。
+      </p>
+      <p>最后核对：2026-12-02 · 一周验证记录仅保存在本机浏览器，不上传。</p>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <noscript>
+      <div class="noscript">此页面需要 JavaScript 才能显示题目切换、计时与评分功能。</div>
+    </noscript>
+
+    <script src="assets/vendor/lucide.min.js"></script>
+    <script src="data/nanjing.js"></script>
+    <script src="data/tongji.js"></script>
+    <script src="data/nanjing-knowledge.js"></script>
+    <script src="data/tongji-knowledge.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
